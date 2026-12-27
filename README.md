@@ -1,2 +1,1 @@
-# 3872
-bluefluff server
+A plain server for web test
